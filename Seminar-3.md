@@ -44,7 +44,7 @@
 
 #### 1.4.2 [landing page](https://www.youtube.com/watch?v=Y410GzWP0nQ&list=PLjK_0lhldyCStfN4TUSg8fR13OMSLaxdY)
 
-#### 1.4.3 [пользовательская история (ссылка на issue)]() [✋ пример](https://github.com/stankin/oop-app/issues/38)
+#### 1.4.3 [пользовательская история (ссылка на issue)](https://github.com/modernClown/Armen.github.io/issues) 
 - Кто: Все студенты потока
 - Роль: Студент
 - Хочу: Получить приложение для игры в судоку
