@@ -81,7 +81,7 @@
 | БА (Тестировщик) | Выявление бизнес-проблем, способы тестирования| [Демушкин](https://github.com/ArchonHS/archonhs.github.io) | [Лскавян](https://github.com/modernClown/Armen.github.io)
 | НИ (Архитектор) | Структура продукта, инструменты разработки и поставки| [Саркисъянц](https://github.com/julesinspection/GrigoryGitHub) | [Демушкин](https://github.com/ArchonHS/archonhs.github.io)
 | ПП (Программист) | Стиль и способы разработки, используемые фреймворки| [Саркисъянц](https://github.com/julesinspection/GrigoryGitHub) | [Демушкин](https://github.com/ArchonHS/archonhs.github.io)
-| КО (Тех.писатель) | Документирование проекта и продукта| ❓[Кузнецова](https://github.com/Muchenie-2020/kristina.github.io) | ❓[Лскавян](https://github.com/modernClown/Armen.github.io)
+| КО (Тех.писатель) | Документирование проекта и продукта| [Кузнецова](https://github.com/Muchenie-2020/kristina.github.io) | [Лскавян](https://github.com/modernClown/Armen.github.io)
 
 ### 2.2. Закрепление обязанностей [✋](https://docs.google.com/spreadsheets/d/1xeEqwI0cFHh2yYPohM6i8j57llVZBQ0uiFibuWjlwGw/edit#gid=2023883763 " стандартные обязанности")
 
